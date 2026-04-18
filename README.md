@@ -1,0 +1,2 @@
+# training
+A company advertisement
